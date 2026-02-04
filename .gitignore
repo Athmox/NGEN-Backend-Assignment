@@ -1,0 +1,45 @@
+# Dependencies
+asset-service/node_modules/
+simulator-service/node_modules/
+
+# Builds / output
+asset-service/dist/
+simulator-service/dist/
+asset-service/build/
+simulator-service/build/
+asset-service/coverage/
+simulator-service/coverage/
+
+# Logs
+asset-service/npm-debug.log*
+simulator-service/npm-debug.log*
+asset-service/yarn-debug.log*
+simulator-service/yarn-debug.log*
+asset-service/yarn-error.log*
+simulator-service/yarn-error.log*
+asset-service/pnpm-debug.log*
+simulator-service/pnpm-debug.log*
+asset-service/logs/
+simulator-service/logs/
+asset-service/*.log
+simulator-service/*.log
+
+# OS / editor
+asset-service/.DS_Store
+simulator-service/.DS_Store
+asset-service/Thumbs.db
+simulator-service/Thumbs.db
+asset-service/.vscode/
+simulator-service/.vscode/
+asset-service/.idea/
+simulator-service/.idea/
+
+# TypeScript
+asset-service/*.tsbuildinfo
+simulator-service/*.tsbuildinfo
+
+# Caches
+asset-service/.cache/
+simulator-service/.cache/
+asset-service/.eslintcache
+simulator-service/.eslintcache
